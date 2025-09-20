@@ -139,7 +139,7 @@ set ARO on/off (forever)
 
 ARO 为 `Auto Remove Offline` 的缩写。
 
-## 拉黑和接触拉黑 ip
+## 拉黑和解除拉黑 ip
 
 ~~我看很多人对这个很期待~~，保守估计有 7 个人曾提过添加这个功能的想法。
 
