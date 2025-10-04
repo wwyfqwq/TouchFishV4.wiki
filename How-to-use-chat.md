@@ -289,4 +289,10 @@ IP         USERNAME    IS_ONLINE    IS_BANNED      SEND_TIMES
 127.0.0.1  UNKNOWN     True         False                   0
 ```
 
+## 执行命令
+```
+cmd <cmd>
+```
+可以在Server中快速执行系统命令，免得再开一个命令行 ~~（或者没法再开命令行）~~ 。
+
 > 有没看懂或者 bug 直接找我，最好提 Issue
