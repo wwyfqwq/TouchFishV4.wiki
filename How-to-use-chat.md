@@ -275,7 +275,7 @@ search banned
 search send_times <times>
 ```
 
-## 缓冲日志
+### 缓冲日志
 
 ```
 flush
@@ -289,10 +289,19 @@ IP         USERNAME    IS_ONLINE    IS_BANNED      SEND_TIMES
 127.0.0.1  UNKNOWN     True         False                   0
 ```
 
-## 执行命令
+## 实用功能
+### 执行命令
 ```
 cmd <cmd>
 ```
 可以在Server中快速执行系统命令，免得再开一个命令行 ~~（或者没法再开命令行）~~ 。
+### 功能妙用
+因为新版chat会把日志和消息输出到log里面，查看不方便，就可以用这个命令：
+```bash
+cmd cat log.txt # Linux(类Unix)端
+```
+```batch
+cmd type log.txt # Windows端
+```
 
 > 有没看懂或者 bug 直接找我，最好提 Issue
