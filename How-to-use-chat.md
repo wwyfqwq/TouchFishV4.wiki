@@ -1,4 +1,5 @@
 Welcome to the TouchFish wiki!
+*本页面编辑者：细数繁星、Piaoztsdy,编辑时间：2025/10/05 14:32开始*
 
 # TouchFish 服务端使用指南
 
@@ -42,7 +43,12 @@ Welcome to the TouchFish wiki!
 进入命令行控制页面后，输入：
 
 ```
-ban words [FILE_ ]
+ban words [FILE_ ] ="} =="}
+```
+
+如果要永久 ban，请使用：
+```
+ban forever words [FILE_ ] ="} =="}
 ```
 
 下面详细介绍这个命令行页面如何使用：
@@ -166,7 +172,6 @@ ban ip <ip1> <ip2> <ip3> ...
 ```
 
 实例：
-
 
 
 如果想永久拉黑：
