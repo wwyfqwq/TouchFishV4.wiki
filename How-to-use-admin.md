@@ -1,8 +1,8 @@
 Welcome to TouchFish wiki!\
-*本页面编辑者：Piaoztsdy,编辑时间：2025/10/04 22:29开始*
+*本页面编辑者：Piaoztsdy,编辑时间：2025/10/05 14:47开始*
 
 # Touchfish 管理员端使用指南
-> v2.0.0 版本中，更新了文件收发功能，会出现兼容性问题。server 也无法完全规避磁现象。因此，这里建议各位在主聊天室中，如果无法确定机房中所有人均使用 v2.0.0，[禁止文件传输功能](https://github.com/2044-space-elevator/TouchFish/wiki/How-to-use-chat#如何禁止文件传输功能)。（详见server页面）
+> v2.0.0 版本中，更新了文件收发功能，会出现兼容性问题。server 也无法完全规避此现象。因此，这里建议各位在主聊天室中，如果无法确定机房中所有人均使用 v2.0.0，[禁止文件传输功能](https://github.com/2044-space-elevator/TouchFish/wiki/How-to-use-chat#如何禁止文件传输功能)。（详见server页面）
 ## Getting started
 首先，你需要现有一个 TouchFish 服务端，戳这条：[TouchFish 服务端使用方法](https://github.com/2044-space-elevator/TouchFish/wiki/How-to-use-chat)，我们默认你已经完全掌握了使用方法，以下是教程。
 ### 1. 打开管理员功能
