@@ -1,5 +1,5 @@
 Welcome to the TouchFish wiki!\
-*本页面编辑者：细数繁星、Piaoztsdy,编辑时间；2025/10/14 22:56开始*
+*本页面编辑者：细数繁星、Piaoztsdy,编辑时间；2025/11/24 22:47结束*
 
 ### 欢迎您使用 TouchFish！
 
@@ -36,6 +36,13 @@ net stop TDFileFilter
 net stop TDNetFilter
 ```
 会发现，无法阻止，所以你需要使用工具。
+
+> **多嘴几句**：\
+> 部分机房可以用下面的命令：
+```batch
+taskkill /f /im MasterHelper.exe && net stop TDNetFilter
+```
+> 来暂时除去极域的网络限制，但是有一些不行~~比如我们机房~~
 
 当然，这工具不是什么打制石器或者其他的（~~历史学疯了，我不是元谋人~~），你可以使用[这个项目](https://github.com/pztsdy/JiyuNetFilterFilter)
 
