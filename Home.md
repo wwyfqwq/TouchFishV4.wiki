@@ -1,5 +1,5 @@
 Welcome to the TouchFish wiki!\
-*本页面编辑者：细数繁星、Piaoztsdy,编辑时间；2025/11/24 22:47结束*
+*本页面编辑者：细数繁星、Piaoztsdy*
 
 ### 欢迎您使用 TouchFish！
 
