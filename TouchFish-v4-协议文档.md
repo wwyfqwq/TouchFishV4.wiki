@@ -1,4 +1,4 @@
-# TouchFish v4 协议文档
+# TouchFish v4 协议文档（2025.12.11 21:03）
 本协议分为三个部分，`Gate`，`Chat` 和 `Server`，协议均使用 json 格式进行发送。英文版和 json 代码块见仓库中的 protocol.txt。
 
 ---
