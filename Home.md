@@ -1,6 +1,8 @@
 Welcome to the TouchFish wiki!\
 *本页面编辑者：细数繁星、Piaoztsdy*
 
+# 注意！由于 TouchFish v4 的发布，本协议的部分内容失效，仅作存档。
+
 ### 欢迎您使用 TouchFish！
 
 这是本软件的 wiki 章节目录
